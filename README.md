@@ -1,4 +1,4 @@
-# Project 10: ETHICS.md
+﻿# Project 10: ETHICS.md
 
 **Type:** Formative (Practice)
 
@@ -14,19 +14,19 @@ Document ethical considerations for your AI application.
 
 ## Requirements
 
-- [ ] AI Feature Description: What AI does
-- [ ] Potential Biases: 3+ biases identified
-- [ ] Mitigation Strategies: How to fix each bias
-- [ ] Transparency: What users are told
-- [ ] Data Privacy: How data is handled
+- [x] AI Feature Description: What AI does
+- [x] Potential Biases: 3+ biases identified
+- [x] Mitigation Strategies: How to fix each bias
+- [x] Transparency: What users are told
+- [x] Data Privacy: How data is handled
 
 ## Deliverables
 
-- [ ] ETHICS.md
+- [x] ETHICS.md
 
 ## Status
 
-- [ ] Not started
-- [ ] In progress
-- [ ] Complete
-- [ ] Pushed to GitHub
+- [x] Not started
+- [x] In progress
+- [x] Complete
+- [x] Pushed to GitHub
